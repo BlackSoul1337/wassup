@@ -8,7 +8,7 @@ ARG VITE_STUN_URL=stun:stun.l.google.com:19302
 ENV VITE_STUN_URL=$VITE_STUN_URL
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:1.29-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
 EXPOSE 8080
