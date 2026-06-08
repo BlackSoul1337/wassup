@@ -1,0 +1,15 @@
+.dockerignore
+.git
+.gitignore
+node_modules
+dist
+coverage
+test-results
+playwright-report
+e2e
+src/**/*.test.ts
+src/**/*.test.tsx
+*.log
+*.tsbuildinfo
+/docs
+*.docx
