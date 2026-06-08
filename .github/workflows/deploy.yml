@@ -22,7 +22,7 @@ jobs:
     environment: production
     steps:
       - name: Checkout deployment files
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
 
       - name: Resolve image references
         shell: bash
